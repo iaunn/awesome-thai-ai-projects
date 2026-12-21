@@ -383,6 +383,7 @@
 | **[PlayIn](https://getplayin.com/play/)** | แอปหาเพื่อนทำกิจกรรมใกล้ตัว เริ่มจากแนวคิดว่าบางทีเราไม่ได้ไม่อยากออกไปทำอะไร แต่แค่หาคนที่อยากทำสิ่งเดียวกันในเวลาเดียวกันไม่เจอ (Beta) | `Social` `Activities` `Beta` |
 | **[Taxi Meter Comparator](https://taxi.narongkorn.com)** | เว็บเปรียบเทียบค่าโดยสารมิเตอร์แท็กซี่แบบเรียลไทม์ เพื่อดูว่ามิเตอร์คิดค่าโดยสารเร็วเกินจริงหรือไม่ โดยกดปุ่มเริ่มนับพร้อมกับที่คนขับกดมิเตอร์ | `Taxi` `Consumer Protection` `Web` |
 | **[Narongkorn Mini Tools](https://bill.narongkorn.com)** | ชุดเครื่องมือเล็ก ๆ ของผู้พัฒนา ทั้งฝากไว้ในใจ ฟักตวง และระบบบิล เปิดให้ติดตามเพิ่มเติมได้บนเว็บและ GitHub | `Tools` `Side Projects` `Open Source` |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | Productivity |
 
 ---
 
